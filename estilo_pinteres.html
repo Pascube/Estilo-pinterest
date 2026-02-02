@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre y guarda ideas creativas sobre diseño, fotografía, recetas y más. Inspiración visual para tus proyectos.">
+    <meta name="keywords" content="pinterest, ideas, inspiración, diseño, fotografía, recetas, decoración, arte, viajes">
+    <meta name="author" content="Tu Nombre">
+    
+    <!-- Canonical URL para evitar contenido duplicado -->
+    <link rel="canonical" href="https://tu-dominio.com/index.html">
+    
+    <!-- Open Graph para redes sociales (opcional pero recomendado) -->
+    <meta property="og:title" content="InspiraBoard - Tu tablero de inspiración">
+    <meta property="og:description" content="Descubre y guarda ideas creativas">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tu-dominio.com">
+    <meta property="og:image" content="https://tu-dominio.com/images/og-image.jpg">
+    
+    <title>InspiraBoard - Descubre ideas e inspiración visual</title>
+</head>
+<body>
+    <!-- Header principal de la página -->
+    <header>
+        <h1>
+            <a href="/" aria-label="Ir a la página principal de InspiraBoard">InspiraBoard</a>
+        </h1>
+        
+        <!-- Navegación principal -->
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="/inicio">Inicio</a></li>
+                <li><a href="/explorar">Explorar</a></li>
+                <li><a href="/crear">Crear Pin</a></li>
+                <li><a href="/mis-tableros">Mis Tableros</a></li>
+            </ul>
+        </nav>
+        
+        <!-- Formulario de búsqueda -->
+        <form role="search" action="/buscar" method="get">
+            <label for="search-input">Buscar ideas e inspiración:</label>
+            <input 
+                type="search" 
+                id="search-input"
+                name="q"
+                placeholder="Buscar ideas, recetas, diseños..." 
+                aria-label="Buscar contenido en InspiraBoard">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+    
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección de categorías destacadas -->
+        <section aria-labelledby="categories-heading">
+            <h2 id="categories-heading">Explora por categorías</h2>
+            <nav aria-label="Categorías de contenido">
+                <ul>
+                    <li><a href="/categoria/diseno-grafico">Diseño Gráfico</a></li>
+                    <li><a href="/categoria/fotografia">Fotografía</a></li>
+                    <li><a href="/categoria/cocina-recetas">Cocina y Recetas</a></li>
+                    <li><a href="/categoria/decoracion-hogar">Decoración del Hogar</a></li>
+                    <li><a href="/categoria/arte-ilustracion">Arte e Ilustración</a></li>
+                    <li><a href="/categoria/viajes">Viajes</a></li>
+                    <li><a href="/categoria/moda-estilo">Moda y Estilo</a></li>
+                    <li><a href="/categoria/arquitectura">Arquitectura</a></li>
+                </ul>
+            </nav>
+        </section>
+        
+        <!-- Sección principal: galería de pines -->
+        <section aria-label="Galería de ideas y pines">
+            <h2>Ideas destacadas para ti</h2>
+            
+            <!-- Pin 1 - Oficina minimalista -->
+            <article>
+                <a href="/pin/oficina-minimalista-123">
+                    <img 
+                        src="https://picsum.photos/400/600?random=1" 
+                        alt="Diseño minimalista de oficina en casa con escritorio de madera clara, lámpara moderna y plantas decorativas junto a ventana con luz natural" 
+                        loading="lazy"
+                        width="400"
+                        height="600">
+                </a>
+                <h3>
+                    <a href="/pin/oficina-minimalista-123">Oficina en casa minimalista</a>
+                </h3>
+                <p>Inspiración para crear un espacio de trabajo productivo y estético con elementos naturales y diseño limpio.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/maria-garcia">María García</a> | 
+                        <a href="/tablero/espacios-trabajo">Espacios de Trabajo</a>
+                    </p>
+                    <p>
+                        <a href="/pin/oficina-minimalista-123/guardar">Guardar</a> | 
+                        <a href="/pin/oficina-minimalista-123/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 2 - Receta de tarta -->
+            <article>
+                <a href="/pin/tarta-chocolate-456">
+                    <img 
+                        src="https://picsum.photos/400/550?random=2" 
+                        alt="Tarta de chocolate decorada con frambuesas frescas, ganache brillante y flores comestibles sobre base de bizcocho esponjoso" 
+                        loading="lazy"
+                        width="400"
+                        height="550">
+                </a>
+                <h3>
+                    <a href="/pin/tarta-chocolate-456">Tarta de chocolate con frambuesas</a>
+                </h3>
+                <p>Receta paso a paso para preparar una deliciosa tarta de chocolate perfecta para ocasiones especiales.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/carlos-ruiz">Carlos Ruiz</a> | 
+                        <a href="/tablero/reposteria">Repostería</a>
+                    </p>
+                    <p>
+                        <a href="/pin/tarta-chocolate-456/guardar">Guardar</a> | 
+                        <a href="/pin/tarta-chocolate-456/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 3 - Fotografía de paisaje -->
+            <article>
+                <a href="/pin/atardecer-alpes-789">
+                    <img 
+                        src="https://picsum.photos/400/500?random=3" 
+                        alt="Paisaje montañoso de los Alpes al atardecer con cielo en tonos naranjas, morados y rosados reflejándose en lago alpino" 
+                        loading="lazy"
+                        width="400"
+                        height="500">
+                </a>
+                <h3>
+                    <a href="/pin/atardecer-alpes-789">Atardecer en los Alpes Suizos</a>
+                </h3>
+                <p>Fotografía de paisaje capturando la magia del atardecer en las montañas más impresionantes de Europa.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/laura-martin">Laura Martín</a> | 
+                        <a href="/tablero/fotografia-paisajes">Fotografía de Paisajes</a>
+                    </p>
+                    <p>
+                        <a href="/pin/atardecer-alpes-789/guardar">Guardar</a> | 
+                        <a href="/pin/atardecer-alpes-789/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 4 - Diseño de logotipo -->
+            <article>
+                <a href="/pin/identidad-marca-101">
+                    <img 
+                        src="https://picsum.photos/400/580?random=4" 
+                        alt="Mockup de identidad corporativa moderna mostrando logotipo geométrico en tarjetas de visita, papelería y aplicaciones digitales con paleta de colores azul y negro" 
+                        loading="lazy"
+                        width="400"
+                        height="580">
+                </a>
+                <h3>
+                    <a href="/pin/identidad-marca-101">Identidad de marca contemporánea</a>
+                </h3>
+                <p>Conceptos de diseño gráfico para branding moderno con enfoque minimalista y tipografía geométrica.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/javier-lopez">Javier López</a> | 
+                        <a href="/tablero/diseno-grafico">Diseño Gráfico</a>
+                    </p>
+                    <p>
+                        <a href="/pin/identidad-marca-101/guardar">Guardar</a> | 
+                        <a href="/pin/identidad-marca-101/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 5 - Decoración interior -->
+            <article>
+                <a href="/pin/salon-escandinavo-202">
+                    <img 
+                        src="https://picsum.photos/400/520?random=5" 
+                        alt="Interior de salón con estilo escandinavo featuring sofá gris claro, mesa de centro de madera natural, plantas verdes y paredes blancas con luz natural abundante" 
+                        loading="lazy"
+                        width="400"
+                        height="520">
+                </a>
+                <h3>
+                    <a href="/pin/salon-escandinavo-202">Salón estilo escandinavo</a>
+                </h3>
+                <p>Ideas de decoración para crear un espacio acogedor con la simplicidad y funcionalidad del diseño nórdico.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/ana-sanchez">Ana Sánchez</a> | 
+                        <a href="/tablero/decoracion-interiores">Decoración de Interiores</a>
+                    </p>
+                    <p>
+                        <a href="/pin/salon-escandinavo-202/guardar">Guardar</a> | 
+                        <a href="/pin/salon-escandinavo-202/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 6 - Moda urbana -->
+            <article>
+                <a href="/pin/outfit-urbano-303">
+                    <img 
+                        src="https://picsum.photos/400/600?random=6" 
+                        alt="Conjunto de moda urbana casual con jeans azules, camiseta blanca básica, chaqueta de cuero marrón y zapatillas blancas minimalistas" 
+                        loading="lazy"
+                        width="400"
+                        height="600">
+                </a>
+                <h3>
+                    <a href="/pin/outfit-urbano-303">Look urbano casual para otoño</a>
+                </h3>
+                <p>Inspiración de moda para crear outfits casuales pero elegantes perfectos para el día a día en la ciudad.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/sofia-torres">Sofía Torres</a> | 
+                        <a href="/tablero/moda-casual">Moda Casual</a>
+                    </p>
+                    <p>
+                        <a href="/pin/outfit-urbano-303/guardar">Guardar</a> | 
+                        <a href="/pin/outfit-urbano-303/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 7 - Arte digital -->
+            <article>
+                <a href="/pin/ilustracion-digital-404">
+                    <img 
+                        src="https://picsum.photos/400/650?random=7" 
+                        alt="Ilustración digital de personaje fantástico en estilo anime con cabello colorido, ojos expresivos y fondo abstracto con efectos de luz vibrantes en tonos púrpura y cyan" 
+                        loading="lazy"
+                        width="400"
+                        height="650">
+                </a>
+                <h3>
+                    <a href="/pin/ilustracion-digital-404">Arte digital conceptual - Personaje fantástico</a>
+                </h3>
+                <p>Técnicas avanzadas de ilustración digital combinando estilos anime con elementos de fantasía contemporánea.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/diego-fernandez">Diego Fernández</a> | 
+                        <a href="/tablero/arte-digital">Arte Digital</a>
+                    </p>
+                    <p>
+                        <a href="/pin/ilustracion-digital-404/guardar">Guardar</a> | 
+                        <a href="/pin/ilustracion-digital-404/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 8 - Comida saludable -->
+            <article>
+                <a href="/pin/bowl-desayuno-505">
+                    <img 
+                        src="https://picsum.photos/400/480?random=8" 
+                        alt="Bowl de desayuno saludable con yogur griego, granola crujiente, arándanos frescos, fresas en rodajas, semillas de chía y miel natural en recipiente de cerámica blanca" 
+                        loading="lazy"
+                        width="400"
+                        height="480">
+                </a>
+                <h3>
+                    <a href="/pin/bowl-desayuno-505">Bowl de desayuno energético</a>
+                </h3>
+                <p>Receta nutritiva y deliciosa para comenzar el día con energía: combinación perfecta de proteínas, fibra y antioxidantes.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/elena-moreno">Elena Moreno</a> | 
+                        <a href="/tablero/vida-saludable">Vida Saludable</a>
+                    </p>
+                    <p>
+                        <a href="/pin/bowl-desayuno-505/guardar">Guardar</a> | 
+                        <a href="/pin/bowl-desayuno-505/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 9 - Jardinería urbana -->
+            <article>
+                <a href="/pin/jardin-vertical-606">
+                    <img 
+                        src="https://picsum.photos/400/570?random=9" 
+                        alt="Jardín vertical en balcón urbano con estructura de madera y plantas colgantes incluyendo pothos, helechos y suculentas creando pared verde decorativa" 
+                        loading="lazy"
+                        width="400"
+                        height="570">
+                </a>
+                <h3>
+                    <a href="/pin/jardin-vertical-606">Jardín vertical para balcón pequeño</a>
+                </h3>
+                <p>Ideas creativas para maximizar espacios reducidos y crear tu propio oasis urbano con plantas de fácil cuidado.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/pablo-jimenez">Pablo Jiménez</a> | 
+                        <a href="/tablero/jardineria-urbana">Jardinería Urbana</a>
+                    </p>
+                    <p>
+                        <a href="/pin/jardin-vertical-606/guardar">Guardar</a> | 
+                        <a href="/pin/jardin-vertical-606/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 10 - Viajes -->
+            <article>
+                <a href="/pin/praga-nocturna-707">
+                    <img 
+                        src="https://picsum.photos/400/530?random=10" 
+                        alt="Calle empedrada de Praga al anochecer iluminada por farolas antiguas, mostrando arquitectura gótica y barroca con Castillo de Praga visible al fondo bajo cielo crepuscular" 
+                        loading="lazy"
+                        width="400"
+                        height="530">
+                </a>
+                <h3>
+                    <a href="/pin/praga-nocturna-707">Calles mágicas de Praga</a>
+                </h3>
+                <p>Guía de los rincones más fotogénicos de la capital checa, perfecta para amantes de la arquitectura histórica europea.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/lucia-ramirez">Lucía Ramírez</a> | 
+                        <a href="/tablero/viajes-europa">Viajes por Europa</a>
+                    </p>
+                    <p>
+                        <a href="/pin/praga-nocturna-707/guardar">Guardar</a> | 
+                        <a href="/pin/praga-nocturna-707/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 11 - Tecnología -->
+            <article>
+                <a href="/pin/setup-programador-808">
+                    <img 
+                        src="https://picsum.photos/400/590?random=11" 
+                        alt="Estación de trabajo de programador con monitor ultrawide de 34 pulgadas, teclado mecánico RGB, mouse ergonómico, laptop MacBook Pro y organizador de cables sobre escritorio ajustable en altura" 
+                        loading="lazy"
+                        width="400"
+                        height="590">
+                </a>
+                <h3>
+                    <a href="/pin/setup-programador-808">Setup profesional de desarrollador</a>
+                </h3>
+                <p>Configuración ergonómica y productiva para programadores: equipamiento, organización y accesorios recomendados.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/miguel-herrera">Miguel Herrera</a> | 
+                        <a href="/tablero/tecnologia-workspace">Tecnología y Workspace</a>
+                    </p>
+                    <p>
+                        <a href="/pin/setup-programador-808/guardar">Guardar</a> | 
+                        <a href="/pin/setup-programador-808/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+            <!-- Pin 12 - Artesanía -->
+            <article>
+                <a href="/pin/ceramica-artesanal-909">
+                    <img 
+                        src="https://picsum.photos/400/540?random=12" 
+                        alt="Colección de macetas de cerámica hechas a mano con diseños geométricos pintados en tonos tierra, azul cobalto y blanco mate, sobre superficie de madera rústica" 
+                        loading="lazy"
+                        width="400"
+                        height="540">
+                </a>
+                <h3>
+                    <a href="/pin/ceramica-artesanal-909">Cerámica artesanal con diseños geométricos</a>
+                </h3>
+                <p>Piezas únicas de cerámica hechas a mano que combinan técnicas tradicionales con patrones modernos minimalistas.</p>
+                <footer>
+                    <p>
+                        Por: <a href="/usuario/carmen-vega">Carmen Vega</a> | 
+                        <a href="/tablero/artesania-diy">Artesanía y DIY</a>
+                    </p>
+                    <p>
+                        <a href="/pin/ceramica-artesanal-909/guardar">Guardar</a> | 
+                        <a href="/pin/ceramica-artesanal-909/compartir">Compartir</a>
+                    </p>
+                </footer>
+            </article>
+            
+        </section>
+        
+        <!-- Sección de tableros sugeridos -->
+        <aside aria-labelledby="suggested-boards-heading">
+            <h2 id="suggested-boards-heading">Tableros que podrían interesarte</h2>
+            <nav aria-label="Tableros sugeridos">
+                <ul>
+                    <li>
+                        <a href="/tablero/minimalismo-diseno">
+                            <strong>Minimalismo en Diseño</strong>
+                            <p>347 pines | Creado por Laura M.</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/tablero/recetas-rapidas">
+                            <strong>Recetas Rápidas</strong>
+                            <p>892 pines | Creado por Carlos R.</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/tablero/fotografia-natural">
+                            <strong>Fotografía de Naturaleza</strong>
+                            <p>1,245 pines | Creado por Ana S.</p>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+    </main>
+    
+    <!-- Pie de página -->
+    <footer>
+        <section aria-labelledby="footer-about-heading">
+            <h3 id="footer-about-heading">Acerca de InspiraBoard</h3>
+            <nav aria-label="Enlaces sobre la empresa">
+                <ul>
+                    <li><a href="/nosotros">Quiénes somos</a></li>
+                    <li><a href="/blog">Blog oficial</a></li>
+                    <li><a href="/carreras">Trabaja con nosotros</a></li>
+                    <li><a href="/prensa">Sala de prensa</a></li>
+                    <li><a href="/contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </section>
+        
+        <section aria-labelledby="footer-help-heading">
+            <h3 id="footer-help-heading">Ayuda y soporte</h3>
+            <nav aria-label="Enlaces de ayuda">
+                <ul>
+                    <li><a href="/ayuda">Centro de ayuda</a></li>
+                    <li><a href="/privacidad">Política de privacidad</a></li>
+                    <li><a href="/terminos">Términos del servicio</a></li>
+                    <li><a href="/cookies">Política de cookies</a></li>
+                    <li><a href="/accesibilidad">Accesibilidad</a></li>
+                </ul>
+            </nav>
+        </section>
+        
+        <section aria-labelledby="footer-resources-heading">
+            <h3 id="footer-resources-heading">Recursos</h3>
+            <nav aria-label="Recursos adicionales">
+                <ul>
+                    <li><a href="/api">API para desarrolladores</a></li>
+                    <li><a href="/creadores">Programa para creadores</a></li>
+                    <li><a href="/empresas">InspiraBoard Business</a></li>
+                    <li><a href="/guias">Guías y tutoriales</a></li>
+                </ul>
+            </nav>
+        </section>
+        
+        <section aria-labelledby="footer-social-heading">
+            <h3 id="footer-social-heading">Síguenos en redes sociales</h3>
+            <nav aria-label="Enlaces a redes sociales">
+                <ul>
+                    <li><a href="https://facebook.com/inspiraboard" rel="noopener noreferrer" target="_blank">Facebook</a></li>
+                    <li><a href="https://instagram.com/inspiraboard" rel="noopener noreferrer" target="_blank">Instagram</a></li>
+                    <li><a href="https://twitter.com/inspiraboard" rel="noopener noreferrer" target="_blank">Twitter (X)</a></li>
+                    <li><a href="https://linkedin.com/company/inspiraboard" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+                    <li><a href="https://youtube.com/inspiraboard" rel="noopener noreferrer" target="_blank">YouTube</a></li>
+                </ul>
+            </nav>
+        </section>
+        
+        <hr>
+        
+        <p>
+            <small>&copy; 2024 InspiraBoard. Todos los derechos reservados.</small>
+        </p>
+        <p>
+            <small>
+                <a href="/mapa-sitio">Mapa del sitio</a> | 
+                <a href="/configuracion">Configuración</a> | 
+                Idioma: <a href="/es" hreflang="es" lang="es">Español</a>
+            </small>
+        </p>
+    </footer>
+</body>
+</html>
